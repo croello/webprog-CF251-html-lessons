@@ -37,6 +37,9 @@ li a{
     font-weight: 600;
     transition: color 0.2s ease;
 }
+nav ul li a:hover{
+    color: red;
+}
 
 
 /*home section*/
