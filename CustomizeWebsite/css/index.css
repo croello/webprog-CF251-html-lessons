@@ -474,20 +474,20 @@ nav ul li a:hover{
 
 
 /*animation*/
-/* Base hidden state before scrolling into view */
+
 .reveal {
     opacity: 0;
     transform: translateY(40px);
     transition: opacity 0.7s ease-out, transform 0.7s ease-out;
 }
 
-/* Visible state triggered on scroll */
+
 .reveal.active {
     opacity: 1;
     transform: translateY(0);
 }
 
-/* Optional directional variations */
+
 .reveal-left {
     opacity: 0;
     transform: translateX(-50px);
