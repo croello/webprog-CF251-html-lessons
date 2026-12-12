@@ -41,7 +41,7 @@
         };
 
         try {
-            // Replace 'your-email@gmail.com' with your actual Gmail address
+            
             const response = await fetch("https://formsubmit.co/ajax/andreicarlos2006@gmail.com", {
                 method: "POST",
                 headers: {
@@ -75,12 +75,12 @@
             if (entry.isIntersecting) {
                 entry.target.classList.add("active");
             } else {
-                // Remove this 'else' block if you only want the animation to play once
+                
                 entry.target.classList.remove("active");
             }
         });
     }, {
-        threshold: 0.15 // triggers when 15% of the element is visible
+        threshold: 0.15 
     });
 
     revealElements.forEach((el) => scrollObserver.observe(el));
