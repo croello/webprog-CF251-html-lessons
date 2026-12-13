@@ -519,6 +519,33 @@ nav ul li a:hover{
     margin: 0;
 }
 
+
+@media (max-width: 768px) {
+    .feedback-card {
+        grid-template-columns: 1fr;
+        padding: 30px 25px;
+        gap: 35px;
+    }
+
+    .input-group input {
+        width: 100%;
+    }
+}
+
+
+
+@media (max-width: 900px) {
+    .portfolio-dashboard {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+    }
+
+    .bg-card {
+        width: 100%;
+    }
+}
+
+
 /*animation*/
 
 .reveal {
@@ -573,26 +600,5 @@ nav ul li a:hover{
     }
     #Introduction-text{
         font-size: 2px;
-    }
-    .feedback-card {
-        grid-template-columns: 1fr;
-        padding: 30px 25px;
-        gap: 35px;
-    }
-
-    .input-group input {
-        width: 100%;
-    }
-}
-
-
-@media (max-width: 900px) {
-    .portfolio-dashboard {
-        grid-template-columns: 1fr;
-        padding: 30px 20px;
-    }
-
-    .bg-card {
-        width: 100%;
     }
 }
