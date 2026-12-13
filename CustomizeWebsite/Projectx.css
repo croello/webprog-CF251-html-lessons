@@ -90,89 +90,37 @@ nav ul li a:hover{
 }
 
 /*about me Section*/
-#About {
+#About{
     scroll-margin-top: 75px;
-    min-height: 90vh;
-    padding: 2rem 1.5rem; 
-    box-sizing: border-box;
 }
-
-.about-title {
-    font-size: clamp(2.4rem, 6vw, 4.375rem);
-    color: red;
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: 800;
-    text-align: center;
-    margin-top: 1rem;
-}
-
-.about-description {
-    color: white;
-    margin: 2rem auto 0 auto; 
-    max-width: 50rem; 
-    width: 100%;
-    text-align: center;
-    font-size: clamp(1.05rem, 2.5vw, 1.625rem);
-    line-height: 1.5;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    letter-spacing: 1.5px;
-}
-
-#box-text {
+    
+#box-text{
     display: flex;
-    flex-wrap: wrap; 
-    gap: 2rem;
-    padding: 2rem 0;
+    gap: 3rem;
+    padding: 2rem;
     justify-content: center;
     scroll-margin-top: 75px;
 }
-
-.stat-box {
-    position: relative;
-    overflow: hidden;
+#box-text1, #box-text2, #box-text3{
     height: 150px;
     width: 200px;
-    border-radius: 8px;
-    margin-top: 1rem;
-    transition: transform 0.4s ease; 
+    border-radius: 4%;
+    margin-top: 2rem;
+    
 }
 
-.stat-box:hover {
-    transform: scale(1.08);
+#box-text1:hover{
+    transform: scale(1.1);
+    transition: 1s;
 }
-
-.stat-bg {
-    position: absolute;
-    inset: -10px;
-    width: calc(100% + 20px);
-    height: calc(100% + 20px);
-    object-fit: cover;
-    filter: blur(8px);
-    border: solid 1rem gray;
+#box-text2:hover{
+    transform: scale(1.1);
+    transition: 1s;
 }
-
-.stat-label {
-    position: relative;
-    font-size: 22px;
-    text-align: center;
-    margin-top: 1rem;
-    color: #ffffff;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    letter-spacing: 2px;
-    font-weight: 500;
+#box-text3:hover{
+    transform: scale(1.1);
+    transition: 1s;
 }
-
-.stat-number {
-    position: relative;
-    text-align: center;
-    color: rgb(187, 0, 0);
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    letter-spacing: 2px;
-    font-weight: 700;
-    font-size: 80px;
-    margin: 0; 
-}
-
 
 /*GALLERY SECTION*/
 #portfolio-dashboard {
@@ -502,19 +450,6 @@ nav ul li a:hover{
 
     .input-group input {
         width: 100%;
-    }
-    #box-text {
-        gap: 1.25rem;
-    }
-
-    .stat-box {
-        width: 100%;
-        max-width: 280px; /* Makes stacked cards look intentional on phones */
-        height: 135px;
-    }
-
-    .stat-number {
-        font-size: 65px;
     }
 }
 
